@@ -24,7 +24,7 @@
     "express-joi-validation": "^6.0.0",
     "express-rate-limit": "^8.0.0",
     "express-winston": "^4.2.0",
-    "helmet": "^8.0.0",
+    "helmet": "^9.0.0",
     "iron-session": "^8.0.1",
     "joi": "^17.11.0",
     "joi-password-complexity": "^5.2.0",
